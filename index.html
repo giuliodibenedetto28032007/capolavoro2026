@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Articoli 11 e 34 - Costituzione Italiana</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#222;
+      overflow-x:hidden;
+    }
+
+    header{
+      height:100vh;
+      background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+      url('https://upload.wikimedia.org/wikipedia/commons/5/5c/Italian_Constitution.jpg');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      animation:fadeIn 2s;
+    }
+
+    header h1{
+      font-size:4rem;
+      margin-bottom:20px;
+    }
+
+    header p{
+      font-size:1.5rem;
+    }
+
+    section{
+      padding:80px 10%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:50px;
+      flex-wrap:wrap;
+      opacity:0;
+      transform:translateY(50px);
+      animation:slideUp 1s forwards;
+    }
+
+    section:nth-child(even){
+      background:white;
+    }
+
+    .text{
+      flex:1;
+      min-width:300px;
+    }
+
+    .text h2{
+      font-size:2.5rem;
+      margin-bottom:20px;
+      color:#003366;
+    }
+
+    .text p, .text li{
+      font-size:1.2rem;
+      line-height:1.8;
+    }
+
+    .image{
+      flex:1;
+      min-width:300px;
+    }
+
+    .image img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+      transition:0.4s;
+    }
+
+    .image img:hover{
+      transform:scale(1.05);
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    @keyframes fadeIn{
+      from{opacity:0;}
+      to{opacity:1;}
+    }
+
+    @keyframes slideUp{
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:2.5rem;
+      }
+
+      section{
+        flex-direction:column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>Articoli 11 e 34</h1>
+    <p>Costituzione Italiana - Esame di Stato</p>
+  </div>
+</header>
+
+<section>
+  <div class="text">
+    <h2>Articolo 11</h2>
+    <p>
+      L’Italia ripudia la guerra come mezzo per risolvere i conflitti tra Stati.
+      Promuove invece la pace, il dialogo e la cooperazione internazionale.
+    </p>
+
+    <ul>
+      <li>Rifiuto della guerra</li>
+      <li>Difesa della pace</li>
+      <li>Collaborazione tra popoli</li>
+      <li>Importanza di ONU e UE</li>
+    </ul>
+  </div>
+
+  <div class="image">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/1280px-Flag_of_the_United_Nations.svg.png">
+  </div>
+</section>
+
+<section>
+  <div class="image">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/School_classroom.jpg/1280px-School_classroom.jpg">
+  </div>
+
+  <div class="text">
+    <h2>Articolo 34</h2>
+
+    <p>
+      La scuola è aperta a tutti.
+      L’istruzione è obbligatoria e gratuita nei primi anni.
+    </p>
+
+    <ul>
+      <li>Diritto allo studio</li>
+      <li>Scuola per tutti</li>
+      <li>Uguaglianza sociale</li>
+      <li>Aiuto agli studenti meritevoli</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="text">
+    <h2>Conclusione</h2>
+
+    <p>
+      Gli articoli 11 e 34 rappresentano valori fondamentali della Repubblica Italiana:
+    </p>
+
+    <ul>
+      <li>Pace</li>
+      <li>Libertà</li>
+      <li>Istruzione</li>
+      <li>Uguaglianza</li>
+    </ul>
+  </div>
+
+  <div class="image">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Palazzo_Montecitorio_Roma.jpg">
+  </div>
+</section>
+
+<footer>
+  <p>Presentazione HTML - Esame di Stato 2026</p>
+</footer>
+
+</body>
+</html>
